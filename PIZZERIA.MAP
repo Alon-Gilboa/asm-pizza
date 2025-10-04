@@ -1,0 +1,11 @@
+
+ Start  Stop   Length Name               Class
+
+ 00000H 01C49H 01C4AH _TEXT              CODE
+ 01C50H 0277AH 00B2BH _DATA              DATA
+ 02780H 0287FH 00100H STACK              STACK
+ 02880H 1227FH 0FA00H SCREEN             
+ 12280H 21C7FH 0FA00H BACKUPSCREEN       
+
+Program entry point at 0000:0000
+
